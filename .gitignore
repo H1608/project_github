@@ -1,0 +1,76 @@
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Build & output
+dist/
+out/
+build/
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Composer / PHP
+vendor/
+
+# Rust
+/target/
+
+# Go
+/bin/
+/pkg/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Misc
+*.swp
+*.tmp
+*.lock
